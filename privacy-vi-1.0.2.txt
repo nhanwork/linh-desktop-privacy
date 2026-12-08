@@ -1,0 +1,81 @@
+BAN TIENG VIET - v1.0.2 (08/12/2026). Thay doi so voi v1.0.1: bo sung Linked/Tracking/retention tung muc Apple (purpose App Functionality, Tracking Khong ca 5 muc; Usage lien ket Co do tinh han muc theo tai khoan). Noi dung thuc chat khong doi.
+
+Chính sách quyền riêng tư - Linh Desktop
+
+Phiên bản: 1.0.0
+Cập nhật lần cuối: Ngày 4 tháng 12 năm 2026
+Đơn vị kiểm soát dữ liệu: Lumination (lumination.vn)
+Liên hệ: service@lumination.vn
+Ứng dụng: Linh Desktop cho Windows, macOS, Linux
+
+Linh Desktop là trợ lý trên máy tính giúp ghi nhớ, quản lý tài liệu, việc cần làm và nhắc việc theo lịch, các kỹ năng tự động hóa, và kết nối tùy chọn với Linh A.I. Hỗ trợ nộp hồ sơ dịch vụ công chỉ là kỹ năng đầu tiên, không phải toàn bộ sản phẩm. Dữ liệu cốt lõi của bạn nằm trên thiết bị của bạn.
+
+Chính sách này giải thích Linh Desktop truy cập, thu thập, truyền đi và lưu trữ những thông tin cá nhân nào, vì sao, chia sẻ với ai, được bảo vệ ra sao, giữ trong bao lâu và bạn kiểm soát chúng thế nào. Một số tính năng mô tả ở đây có thể chưa có ở mọi phiên bản hoặc gói dịch vụ. Phần chính sách về một tính năng chỉ áp dụng khi tính năng đó có trong ứng dụng và đang được bật. Chúng tôi xử lý dữ liệu cá nhân theo Luật Bảo vệ dữ liệu cá nhân của Việt Nam và các văn bản hướng dẫn thi hành.
+
+1. Chúng tôi thu thập những gì
+
+Tài khoản: Mã người dùng Linh A.I, tên hiển thị, tổ chức (với tài khoản doanh nghiệp) và thông tin đăng nhập do Linh cấp (mã đăng nhập hoặc mã truy cập). Việc đăng nhập diễn ra trên trình duyệt của hệ thống hoặc trên màn hình kết nối của ứng dụng. Mã đăng nhập và mã truy cập được giữ trong kho bảo mật của hệ điều hành. Chúng tôi không bao giờ yêu cầu, xem hay lưu mật khẩu, mã dùng một lần (OTP) hoặc số thẻ ngân hàng của bạn. Trợ lý không bao giờ giải mã CAPTCHA thay bạn.
+
+Nội dung bạn cung cấp: các cuộc trò chuyện; bộ nhớ dài hạn mà bạn đã nói ra hoặc xác nhận, như hồ sơ, sở thích, con người, dự án, sự kiện và quyết định; tài liệu, chỉ từ các thư mục bạn kết nối hoặc các tệp bạn kéo thả vào; việc cần làm, việc chạy định kỳ và lịch sử chạy của chúng; các phiên dùng kỹ năng và giấy tờ bạn cung cấp để điền biểu mẫu; và lịch sử hoạt động ghi lại trợ lý đã làm gì và ai yêu cầu.
+
+Thiết bị và việc sử dụng: phiên bản ứng dụng, phiên bản hệ điều hành, báo cáo lỗi đã loại bỏ dữ liệu cá nhân, số lượt dùng AI để tính hạn mức, và thống kê sử dụng ẩn danh không bắt buộc mà bạn có thể tắt.
+
+Chúng tôi không thu thập vị trí, danh bạ hay dữ liệu sức khỏe. Các chủ đề nhạy cảm và số giấy tờ tùy thân không bao giờ được giữ trong bộ nhớ chung. Giấy tờ tùy thân chỉ được giữ trong một kho mã hóa riêng, dành cho kỹ năng cần đến chúng.
+
+2. Chúng tôi dùng thông tin như thế nào
+
+Để trả lời, giữ ngữ cảnh theo thời gian, tìm tệp của bạn kèm trích dẫn nguồn, tạo việc cần làm, gửi nhắc việc, chạy việc định kỳ ở chế độ nền khi bạn cho phép, điền biểu mẫu trong các dịch vụ do bạn khởi động, áp dụng hạn mức sử dụng, phát hiện lạm dụng và sửa lỗi. Chúng tôi chỉ dùng dữ liệu cho các mục đích này, khi có sự đồng ý của bạn hoặc căn cứ khác mà pháp luật cho phép.
+
+Trợ lý dừng lại trước các bước nộp, gửi, thanh toán, xóa, ký hoặc xác nhận có giá trị pháp lý. Những bước đó luôn do bạn thực hiện. Chúng tôi không bán dữ liệu của bạn, không dùng dữ liệu cho quảng cáo, và không dùng nội dung của bạn để huấn luyện các mô hình AI đa dụng.
+
+3. Những bên khác xử lý dữ liệu
+
+Máy chủ trung gian AI bảo mật (cho trả lời và tìm kiếm trên đám mây): chỉ nhận lượng nội dung tối thiểu cần cho câu trả lời hiện tại. Các thông tin nhận dạng như số điện thoại, email, số giấy tờ được che trước khi gửi ở những chỗ ứng dụng nhận ra được; chế độ riêng tư che số giấy tờ tùy thân trước khi gửi. Máy chủ trung gian và các nhà cung cấp AI mà nó sử dụng xử lý theo chỉ dẫn của chúng tôi theo hợp đồng, chỉ được dùng nội dung để tạo câu trả lời cho bạn và bị cấm theo hợp đồng không được dùng nội dung để huấn luyện mô hình của họ.
+
+Chế độ AI trên thiết bị hoặc trong tổ chức: dữ liệu ở lại trên máy của bạn hoặc trong mạng nội bộ của tổ chức khi bạn chọn các chế độ này.
+
+Kết nối Linh A.I: chỉ khi bạn bật và cấp quyền. Mọi yêu cầu đều được ghi rõ nguồn. Bạn có thể tắt toàn bộ bất cứ lúc nào.
+
+Các dịch vụ khác bạn kết nối: chỉ nhận những gì bạn cài đặt. Mỗi bên chỉ nhận đúng phần cần cho việc của mình.
+
+Cơ quan nhà nước: chúng tôi chỉ cung cấp dữ liệu cá nhân cho cơ quan có thẩm quyền khi pháp luật yêu cầu.
+
+Chúng tôi không bao giờ chia sẻ mật khẩu, mã dùng một lần hay lời giải CAPTCHA của bạn với bất kỳ ai. Giấy tờ tùy thân được giữ trong một kho mã hóa riêng trên thiết bị của bạn. Ở chế độ Đám mây, chúng chỉ được gửi tới máy chủ trung gian bảo mật khi bạn yêu cầu trích xuất thông tin giấy tờ. Ở chế độ Riêng tư và Cục bộ, bước đó chạy trên thiết bị của bạn hoặc trong mạng nội bộ của tổ chức.
+
+Nơi xử lý dữ liệu: toàn bộ việc xử lý trên đám mây, gồm máy chủ trung gian và các nhà cung cấp AI mà nó sử dụng, diễn ra trên máy chủ đặt tại Việt Nam. Chúng tôi không chuyển dữ liệu cá nhân của bạn ra nước ngoài.
+
+4. Dữ liệu được lưu ở đâu, được bảo vệ ra sao và giữ trong bao lâu
+
+Dữ liệu của bạn được lưu dưới dạng mã hóa trên thiết bị, trong thư mục dữ liệu của ứng dụng. Các trường thông tin cá nhân được mã hóa theo chuẩn của ngành. Ở nơi có hỗ trợ, khóa mã hóa được bảo vệ bởi hệ điều hành và bởi một cụm từ khôi phục chỉ hiển thị một lần khi cài đặt. Mọi dữ liệu gửi qua mạng đều được mã hóa trên đường truyền.
+
+Sao lưu tự động (khi có và được bật): một tệp sao lưu đã mã hóa, giữ vài bản gần nhất, lưu vào thư mục bên ngoài do bạn chọn. Sao lưu lên đám mây là tùy chọn, được mã hóa và chỉ mở được bằng cụm từ khôi phục của bạn.
+
+Mặc định: cuộc trò chuyện và bộ nhớ trên thiết bị được giữ đến khi bạn xóa; lịch sử hoạt động giữ 1 năm; tệp dùng cho kỹ năng được xóa sau khi nộp hồ sơ; mục đã xóa được giữ trong một thời gian ngắn để có thể khôi phục. Nội dung gửi tới máy chủ trung gian được xóa ngay sau khi tạo xong câu trả lời và không được lưu lại. Bạn có thể thay đổi các thiết lập trên máy trong phần Cài đặt. Lệnh Quên (Forget) xóa vĩnh viễn mục đó cùng dữ liệu tìm kiếm của nó. Nếu bạn mất cả thiết bị lẫn cụm từ khôi phục, dữ liệu sẽ không thể khôi phục.
+
+Nếu xảy ra sự cố lộ, mất dữ liệu cá nhân, chúng tôi sẽ thông báo cho bạn và cơ quan có thẩm quyền theo quy định của pháp luật.
+
+5. Lựa chọn và quyền của bạn
+
+Xem, sửa, xóa và ghim những gì ứng dụng ghi nhớ, và xem thông tin đó đến từ đâu. Xuất bộ nhớ, việc cần làm, cuộc trò chuyện và lịch sử ra các định dạng tệp phổ biến. Sự đồng ý được hỏi riêng cho từng mục đích và có thể rút lại bất cứ lúc nào trong phần Cài đặt. Rút lại sự đồng ý sẽ dừng tính năng liên quan. Thiết bị doanh nghiệp có thể do tổ chức của bạn quản lý, và điều này được hiển thị trong ứng dụng.
+
+Bạn cũng có quyền được biết; truy cập, chỉnh sửa và xóa dữ liệu; nhận bản sao dữ liệu; hạn chế hoặc phản đối việc xử lý; và khiếu nại tới cơ quan có thẩm quyền. Nếu ứng dụng chưa có tính năng bạn cần, hãy gửi yêu cầu tới service@lumination.vn. Chúng tôi phản hồi trong thời hạn pháp luật quy định.
+
+6. Quyền truy cập trên máy tính của bạn
+
+Thư mục: chỉ các thư mục bạn cấp quyền; mặc định chỉ đọc, chỉ ghi khi bạn cho phép với từng thư mục. Tệp bị xóa được chuyển vào thùng rác của hệ thống. Trình duyệt tích hợp: mỗi kỹ năng một phiên riêng biệt, giới hạn trong các dịch vụ đã khai báo cho kỹ năng đó. Thông báo hệ thống cho nhắc việc và yêu cầu phê duyệt. Mạng: chỉ máy chủ trung gian bảo mật, Linh A.I khi được bật, và các dịch vụ bạn thêm; phiên bản cài ngoài Microsoft Store còn kết nối tới máy chủ cập nhật. Phiên bản tải từ Microsoft Store chỉ được cập nhật qua Microsoft Store. Không chạy lệnh tùy ý trên máy.
+
+Quyền truy cập được hỏi khi tính năng cần đến. Từ chối không làm khóa các phần còn lại của ứng dụng.
+
+7. Các chế độ AI
+
+Bạn có thể chọn chế độ đám mây, riêng tư, trên thiết bị hoặc trong tổ chức (khi có). Thanh trạng thái luôn hiển thị AI đang chạy ở đâu; với chế độ đám mây, ứng dụng cho biết việc xử lý diễn ra tại Việt Nam. Quản trị viên có thể khóa lựa chọn này. Câu trả lời do AI tạo ra và có thể chưa chính xác; hãy kiểm tra lại thông tin quan trọng trước khi sử dụng.
+
+8. Trẻ em
+
+Linh Desktop dành cho người từ 18 tuổi trở lên. Người dưới 18 tuổi chỉ được sử dụng khi có sự đồng ý của cha mẹ hoặc người giám hộ theo quy định của pháp luật. Nếu phát hiện chúng tôi đang giữ dữ liệu cá nhân của trẻ em mà không có sự đồng ý cần thiết, chúng tôi sẽ xóa dữ liệu đó.
+
+9. Thay đổi và liên hệ
+
+Các thay đổi quan trọng được thông báo trong ứng dụng trước khi áp dụng. Câu hỏi, yêu cầu thực hiện quyền của bạn hoặc yêu cầu xóa dữ liệu: service@lumination.vn.
+
+Khai báo cho Microsoft Store: ứng dụng này truy cập, thu thập và truyền thông tin cá nhân như mô tả ở trên. Dữ liệu cốt lõi ở lại trên thiết bị. Dữ liệu chỉ được truyền ra ngoài tới máy chủ trung gian AI bảo mật đặt tại Việt Nam, tới Linh A.I khi được bật, và tới các dịch vụ bạn kết nối, dựa trên sự đồng ý của bạn. Phiên bản trên Microsoft Store chỉ được cập nhật qua Microsoft Store.

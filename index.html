@@ -9,7 +9,7 @@
 <body>
 <h1>Chính sách quyền riêng tư - Linh Desktop</h1>
 <div class="meta">
-<p><strong>Phiên bản:</strong> 1.0.1 (sửa làm rõ báo lỗi local + thêm Phụ lục A đối chiếu Apple; nội dung thực chất giữ nguyên từ 1.0.0)<br>
+<p><strong>Phiên bản:</strong> 1.0.2 (bổ sung Linked/Tracking/retention cho từng mục Apple; nội dung thực chất giữ nguyên từ 1.0.1)<br>
 <strong>Cập nhật lần cuối:</strong> Ngày 8 tháng 12 năm 2026<br>
 <strong>Đơn vị kiểm soát dữ liệu:</strong> Lumination (lumination.vn)<br>
 <strong>Liên hệ:</strong> service@lumination.vn<br>
@@ -24,13 +24,14 @@
 <p><strong>Chẩn đoán chỉ lưu trên máy, không truyền đi:</strong> báo cáo lỗi đã loại bỏ dữ liệu cá nhân, nhật ký lỗi và crash dump chỉ nằm trong thư mục dữ liệu của ứng dụng trên máy bạn (xem mã nguồn <code>diagnostics.ts</code>: <code>uploadToServer: false</code>). Vì không truyền khỏi máy nên mục này không tính là thu thập theo định nghĩa của Apple.</p>
 <p>Chúng tôi <strong>không</strong> thu thập: vị trí; danh bạ; dữ liệu sức khỏe/thể chất; thông tin tài chính, thanh toán, thẻ; thông tin nhạy cảm (sắc tộc, xu hướng tính dục, thai sản, khuyết tật, tôn giáo, công đoàn, chính kiến, di truyền, sinh trắc); lịch sử duyệt web/tìm kiếm (trình duyệt tích hợp và tìm tệp chạy tại máy); Device ID quảng cáo; mua hàng; chẩn đoán từ xa; dữ liệu theo dõi quảng cáo. Không quảng cáo, không tracking chéo ứng dụng.</p>
 <h2>Phụ lục A. Đối chiếu khai báo Apple (đúng 5 mục đã tick)</h2>
-<p>Bảng này phản ánh đúng các ô đã chọn trong App Store Connect &gt; App Privacy &gt; Data Collection. Mục đích duy nhất là <strong>App Functionality</strong> (vận hành tính năng). Không dùng cho quảng cáo, không bán dữ liệu, không huấn luyện mô hình đa dụng.</p>
+<p>Bảng này phản ánh đúng các ô đã chọn trong App Store Connect &gt; App Privacy &gt; Data Collection. Mục đích duy nhất là <strong>App Functionality</strong> (vận hành tính năng). <strong>Tracking theo định nghĩa Apple: Không</strong> với cả 5 mục (không quảng cáo bên thứ ba, không chia sẻ dữ liệu cho broker/nhà quảng cáo, không liên kết chéo app-công ty). Không dùng cho quảng cáo, không bán dữ liệu, không huấn luyện mô hình đa dụng.</p>
 <ul>
 <li><strong>Name (Contact Info)</strong> — tên hiển thị tài khoản. Liên kết với người dùng. Giữ theo vòng đời tài khoản.</li>
 <li><strong>Other User Content (User Content)</strong> — chat, bộ nhớ đã xác nhận, tài liệu bạn chọn, việc cần làm. Chỉ gửi lượng tối thiểu cho câu trả lời hiện tại tới relay tại Việt Nam, xóa ngay sau khi xong. Liên kết với người dùng.</li>
 <li><strong>User ID (Identifiers)</strong> — mã người dùng / mã truy cập (Bearer) để xác thực và tính hạn mức. Liên kết với người dùng. Giữ theo vòng đời tài khoản.</li>
-<li><strong>Product Interaction + Other Usage Data (Usage Data)</strong> — lượt mở app, thao tác, số lượt dùng AI tính hạn mức, thống kê ẩn danh (tắt được). Có thể không liên kết trực tiếp khi ở chế độ ẩn danh. Giữ tối đa 12 tháng.</li>
+<li><strong>Product Interaction + Other Usage Data (Usage Data)</strong> — lượt mở app, thao tác, số lượt dùng AI tính hạn mức, thống kê ẩn danh (tắt được). <strong>Liên kết với người dùng: Có</strong> (tính hạn mức theo tài khoản); riêng thống kê ẩn danh khi tắt định danh thì không liên kết. <strong>Giữ tối đa 12 tháng.</strong></li>
 </ul>
+<p><strong>Tracking: Không</strong> với cả 5 mục. Dữ liệu trên máy (cuộc trò chuyện, bộ nhớ, lịch sử) giữ đến khi bạn xóa trong Cài đặt hoặc gỡ app; lệnh Quên xóa vĩnh viễn mục đó.</p>
 <p>Phiên bản app, hệ điều hành và báo lỗi chỉ dùng tại máy để sửa lỗi, không truyền đi nên không khai báo.</p>
 <h2>2. Chúng tôi dùng thông tin như thế nào</h2>
 <p>Để trả lời, giữ ngữ cảnh theo thời gian, tìm tệp của bạn kèm trích dẫn nguồn, tạo việc cần làm, gửi nhắc việc, chạy việc định kỳ ở chế độ nền khi bạn cho phép, điền biểu mẫu trong các dịch vụ do bạn khởi động, áp dụng hạn mức sử dụng, phát hiện lạm dụng và sửa lỗi. Chúng tôi chỉ dùng dữ liệu cho các mục đích này, khi có sự đồng ý của bạn hoặc căn cứ khác mà pháp luật cho phép.</p>
